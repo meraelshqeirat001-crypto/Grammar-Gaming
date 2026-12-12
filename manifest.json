@@ -1,0 +1,18 @@
+{
+  "name": "Grammar Adventure - Grade 4",
+  "short_name": "Grammar Adventure",
+  "description": "Bilingual English grammar game by Teacher Salam Alsahouri",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5ff",
+  "theme_color": "#6046d8",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
